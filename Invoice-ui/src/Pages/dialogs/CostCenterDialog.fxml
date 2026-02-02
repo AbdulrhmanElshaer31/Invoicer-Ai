@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="controller.dialogs.CostCenterDialogController"
+      styleClass="dialog-container" stylesheets="@dialogs.css" 
+      spacing="20" prefWidth="380">
+
+    <!-- Name -->
+    <VBox styleClass="form-section">
+        <Label text="Cost Center Name *" styleClass="form-label"/>
+        <TextField fx:id="nameField" promptText="e.g. Marketing, Operations" styleClass="form-input"/>
+    </VBox>
+
+    <!-- Description -->
+    <VBox styleClass="form-section">
+        <Label text="Description" styleClass="form-label"/>
+        <Label text="Brief description of this cost center" styleClass="form-sublabel"/>
+        <TextArea fx:id="descriptionArea" promptText="Enter description..." 
+                  prefRowCount="3" styleClass="form-textarea"/>
+    </VBox>
+
+</VBox>

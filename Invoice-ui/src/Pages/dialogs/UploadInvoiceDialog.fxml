@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="controller.dialogs.UploadInvoiceDialogController"
+      styleClass="dialog-scroll" stylesheets="@dialogs.css" 
+      fitToWidth="true" prefHeight="520" prefWidth="520">
+
+    <VBox styleClass="dialog-container" spacing="20">
+
+        <!-- File Selection Section -->
+        <VBox styleClass="form-section">
+            <Label text="Invoice File *" styleClass="form-label"/>
+            <Label text="Supported: PDF, JPG, PNG" styleClass="form-sublabel"/>
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <TextField fx:id="filePathField" promptText="No file selected" 
+                           editable="false" styleClass="file-path-field" HBox.hgrow="ALWAYS"/>
+                <Button fx:id="browseBtn" text="Browse" styleClass="btn-browse" onAction="#handleBrowse"/>
+            </HBox>
+            <HBox fx:id="fileInfoBox" styleClass="file-info-box" visible="false" managed="false">
+                <Label fx:id="fileIconLabel" text="📄" styleClass="file-icon"/>
+                <VBox spacing="2">
+                    <Label fx:id="fileNameLabel" styleClass="file-name"/>
+                    <Label fx:id="fileSizeLabel" styleClass="file-size"/>
+                </VBox>
+            </HBox>
+        </VBox>
+
+        <!-- Invoice Name -->
+        <VBox styleClass="form-section">
+            <Label text="Invoice Name *" styleClass="form-label"/>
+            <TextField fx:id="nameField" promptText="Enter invoice name" styleClass="form-input"/>
+        </VBox>
+
+        <!-- Two Column Row -->
+        <HBox styleClass="form-row" spacing="16">
+            <!-- Cost Center -->
+            <VBox styleClass="form-section" HBox.hgrow="ALWAYS">
+                <Label text="Cost Center *" styleClass="form-label"/>
+                <ComboBox fx:id="costCenterCombo" promptText="Select" 
+                          styleClass="form-combo" maxWidth="Infinity"/>
+            </VBox>
+            <!-- Expense Type -->
+            <VBox styleClass="form-section" HBox.hgrow="ALWAYS">
+                <Label text="Expense Type *" styleClass="form-label"/>
+                <ComboBox fx:id="expenseTypeCombo" promptText="Select" 
+                          styleClass="form-combo" maxWidth="Infinity"/>
+            </VBox>
+        </HBox>
+
+        <!-- Payment Status & Transaction Type Row -->
+        <HBox styleClass="form-row" spacing="16">
+            <VBox styleClass="form-section" HBox.hgrow="ALWAYS">
+                <Label text="Payment Status *" styleClass="form-label"/>
+                <ComboBox fx:id="paymentStatusCombo" promptText="Select" 
+                          styleClass="form-combo" maxWidth="Infinity"/>
+            </VBox>
+            <VBox styleClass="form-section" HBox.hgrow="ALWAYS">
+                <Label text="Transaction Type *" styleClass="form-label"/>
+                <ComboBox fx:id="transactionTypeCombo" promptText="Select" 
+                          styleClass="form-combo" maxWidth="Infinity"/>
+            </VBox>
+        </HBox>
+
+        <!-- Amount -->
+        <VBox styleClass="form-section">
+            <Label text="Amount" styleClass="form-label"/>
+            <TextField fx:id="amountField" promptText="0.00" styleClass="form-input"/>
+        </VBox>
+
+        <!-- Description -->
+        <VBox styleClass="form-section">
+            <Label text="Description" styleClass="form-label"/>
+            <Label text="Optional notes about this invoice" styleClass="form-sublabel"/>
+            <TextArea fx:id="descriptionArea" promptText="Enter description..." 
+                      prefRowCount="2" styleClass="form-textarea"/>
+        </VBox>
+
+    </VBox>
+</ScrollPane>

@@ -1,0 +1,161 @@
+/* ============================ */
+/* SETTINGS PAGE                */
+/* ============================ */
+.settings-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.settings-scroll-pane .viewport {
+    -fx-background-color: #F1F3F8;
+}
+
+.settings-container {
+    -fx-background-color: #F1F3F8;
+    -fx-alignment: TOP_CENTER;
+}
+
+/* ============================ */
+/* PAGE HEADERS                 */
+/* ============================ */
+.page-title {
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: 700;
+}
+
+.page-subtitle {
+    -fx-text-fill: #64748B;
+    -fx-font-weight: 400;
+}
+
+.section-title {
+    -fx-text-fill: #1E293B;
+    -fx-font-weight: 600;
+}
+
+.section-subtitle {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 13px;
+}
+
+/* ============================ */
+/* CARD CONTAINERS              */
+/* ============================ */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.04), 8, 0, 0, 2);
+}
+
+.logout-card {
+    -fx-background-color: #FEFEFE;
+}
+
+/* ============================ */
+/* FORM ELEMENTS                */
+/* ============================ */
+.form-label {
+    -fx-text-fill: #374151;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+}
+
+.form-input {
+    -fx-background-color: #F9FAFB;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-padding: 14px 16px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1E293B;
+    -fx-prompt-text-fill: #9CA3AF;
+}
+
+.form-input:focused {
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 1.5px;
+    -fx-background-color: #FFFFFF;
+}
+
+.form-input:hover {
+    -fx-border-color: #CBD5E1;
+}
+
+.form-separator {
+    -fx-background-color: #E5E7EB;
+    -fx-pref-height: 1px;
+    -fx-max-height: 1px;
+}
+
+/* ============================ */
+/* BUTTONS                      */
+/* ============================ */
+.btn-primary {
+    -fx-background-color: #2563EB;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-padding: 14px 28px;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #1E40AF;
+}
+
+.btn-logout {
+    -fx-background-color: #FEF2F2;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-padding: 12px 24px;
+    -fx-cursor: hand;
+    -fx-border-color: #FECACA;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.btn-logout:hover {
+    -fx-background-color: #FEE2E2;
+    -fx-border-color: #FCA5A5;
+}
+
+.btn-logout:pressed {
+    -fx-background-color: #FECACA;
+}
+
+/* ============================ */
+/* SCROLLBAR                    */
+/* ============================ */
+.settings-scroll-pane .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.settings-scroll-pane .scroll-bar .thumb {
+    -fx-background-color: #CBD5E1;
+    -fx-background-radius: 4px;
+}
+
+.settings-scroll-pane .scroll-bar .thumb:hover {
+    -fx-background-color: #94A3B8;
+}
+
+.settings-scroll-pane .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.settings-scroll-pane .scroll-bar .increment-button,
+.settings-scroll-pane .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}

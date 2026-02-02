@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1200.0"
+            styleClass="root"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.AuthController"
+            stylesheets="@login.css">
+
+    <children>
+        <!-- Divider -->
+        <AnchorPane layoutX="598.0" layoutY="166.0"
+                    prefHeight="468.0" prefWidth="2.0"
+                    styleClass="divider"/>
+
+        <!-- Image -->
+        <ImageView fitHeight="346.0" fitWidth="346.0"
+                   layoutX="120.0" layoutY="192.0">
+            <image>
+                <Image url="@../../icons/image.png"/>
+            </image>
+        </ImageView>
+
+        <!-- Header -->
+        <Label layoutX="804.0" layoutY="140.0"
+               text="Sign In" styleClass="header"/>
+
+        <!-- Email -->
+        <Label layoutX="733.0" layoutY="234.0"
+               text="Email" styleClass="field-label"/>
+
+        <TextField fx:id="emailField"
+                   layoutX="739.0" layoutY="263.0"
+                   prefWidth="260.0" promptText="Email"
+                   styleClass="input"/>
+
+        <!-- Password -->
+        <Label layoutX="733.0" layoutY="325.0"
+               text="Password" styleClass="field-label"/>
+
+        <PasswordField fx:id="passwordField"
+                       layoutX="739.0" layoutY="354.0"
+                       prefWidth="260.0" promptText="Password"
+                       styleClass="input"/>
+
+        <!-- Error Label -->
+        <Label fx:id="errorLabel"
+               layoutX="739.0" layoutY="405.0"
+               prefWidth="260.0" styleClass="error-text"/>
+
+        <!-- Login Button -->
+        <Button fx:id="loginButton"
+                layoutX="739.0" layoutY="440.0"
+                prefWidth="260.0" prefHeight="44.0"
+                text="Sign In" styleClass="primary-btn"
+                onAction="#handleLogin"/>
+
+        <!-- Footer -->
+        <Label layoutX="754.0" layoutY="510.0"
+               text="Don't have an account?" styleClass="muted-text"/>
+
+        <Button layoutX="900.0" layoutY="500.0"
+                text="Create account" styleClass="link-btn"
+                onAction="#navigateToSignup"/>
+    </children>
+</AnchorPane>

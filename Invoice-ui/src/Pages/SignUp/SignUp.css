@@ -1,0 +1,114 @@
+/* ===== Root ===== */
+.root {
+    -fx-background-color: #F1F3F8;
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ===== Divider ===== */
+.divider {
+    -fx-background-color: linear-gradient(to bottom, transparent, #E2E8F0, transparent);
+}
+
+/* ===== Header ===== */
+.header {
+    -fx-font-size: 34px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1E293B;
+}
+
+/* ===== Labels ===== */
+.field-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #334155;
+}
+
+/* ===== Inputs ===== */
+.input {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1.5px;
+    -fx-padding: 12 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1E293B;
+    -fx-prompt-text-fill: #94A3B8;
+    -fx-pref-height: 48px;
+}
+
+.input:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #2563EB;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.15), 8, 0, 0, 2);
+}
+
+.input:hover {
+    -fx-border-color: #CBD5E1;
+}
+
+/* ===== Primary Button ===== */
+.primary-btn {
+    -fx-background-color: #2563EB;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.3), 12, 0, 0, 4);
+    -fx-pref-height: 48px;
+    -fx-border-color: transparent;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #1D4ED8;
+    -fx-effect: dropshadow(gaussian, rgba(37, 99, 235, 0.4), 16, 0, 0, 6);
+}
+
+.primary-btn:pressed {
+    -fx-background-color: #1E40AF;
+}
+
+.primary-btn:disabled {
+    -fx-background-color: #93C5FD;
+    -fx-cursor: default;
+    -fx-effect: none;
+}
+
+/* ===== Link Button ===== */
+.link-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2563EB;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+    -fx-alignment: center;
+    -fx-border-color: transparent;
+}
+
+.link-btn:hover {
+    -fx-text-fill: #1D4ED8;
+    -fx-underline: true;
+}
+
+/* ===== Muted Text ===== */
+.muted-text {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 13px;
+}
+
+/* ===== Error Text ===== */
+.error-text {
+    -fx-text-fill: #DC2626;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+}
+
+/* ===== Success Text ===== */
+.success-text {
+    -fx-text-fill: #16A34A;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+}

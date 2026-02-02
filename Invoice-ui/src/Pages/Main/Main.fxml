@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.RadialGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="mainBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="900.0" prefWidth="1400.0" stylesheets="@Main.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Pages.Main.MainController">
+    <top>
+        <HBox prefHeight="110.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+            <children>
+                <AnchorPane prefHeight="110.0" prefWidth="280.0" styleClass="sidebar-top">
+                    <children>
+                        <ImageView fitHeight="70.0" fitWidth="120.0" layoutX="15.0" layoutY="15.0">
+                            <image>
+                                <Image url="@../../icons/image - Copy.png" />
+                            </image>
+                        </ImageView>
+                        <Label alignment="CENTER" layoutX="110.0" layoutY="35.0" styleClass="header" text="Invoicer">
+                            <font>
+                                <Font size="24.0" />
+                            </font>
+                            <textFill>
+                                <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                                    <stops>
+                                        <Stop>
+                                            <color>
+                                                <Color red="0.333" green="0.596" blue="0.835" />
+                                            </color>
+                                        </Stop>
+                                        <Stop offset="1.0">
+                                            <color>
+                                                <Color red="1.0" green="1.0" blue="1.0" />
+                                            </color>
+                                        </Stop>
+                                    </stops>
+                                </RadialGradient>
+                            </textFill>
+                        </Label>
+                        <AnchorPane layoutX="30.0" layoutY="108.0" prefHeight="1.0" prefWidth="220.0" styleClass="devider" />
+                    </children>
+                </AnchorPane>
+                <AnchorPane prefHeight="110.0" styleClass="top-header" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label fx:id="welcomeLabel" layoutX="30.0" layoutY="25.0" styleClass="welcome-text" text="Welcome back!">
+                            <font>
+                                <Font size="26.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="30.0" layoutY="60.0" styleClass="subtitle-text" text="Upload and manage your invoices easily" >
+                            <font>
+                                <Font size="14.0" />
+                            </font>
+                        </Label>
+                        <!-- Logout Button -->
+                        <Button fx:id="logoutBtn" layoutY="35.0" mnemonicParsing="false" onAction="#handleLogout" styleClass="logout-btn" text="Logout" AnchorPane.rightAnchor="30.0">
+                            <font>
+                                <Font size="14.0" />
+                            </font>
+                        </Button>
+                    </children>
+                </AnchorPane>
+            </children>
+        </HBox>
+    </top>
+    <left>
+        <VBox prefHeight="790.0" prefWidth="280.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+            <children>
+                <AnchorPane prefHeight="90.0" prefWidth="280.0">
+                    <children>
+                        <AnchorPane fx:id="homePane" layoutX="20.0" layoutY="15.0" prefHeight="60.0" prefWidth="240.0" styleClass="home">
+                            <children>
+                                <Label layoutX="75.0" layoutY="18.0" styleClass="homeLable" text="Home">
+                                    <font>
+                                        <Font size="16.0" />
+                                    </font>
+                                </Label>
+                                <AnchorPane layoutX="15.0" layoutY="10.0" prefHeight="38.0" prefWidth="38.0" styleClass="icon">
+                                    <children>
+                                        <ImageView fitHeight="22.0" fitWidth="22.0" layoutX="8.0" layoutY="8.0">
+                                            <image>
+                                                <Image url="@../../icons/icons8-home-48.png" />
+                                            </image>
+                                        </ImageView>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+                <AnchorPane layoutX="10.0" layoutY="10.0" prefHeight="90.0" prefWidth="280.0">
+                    <children>
+                        <AnchorPane fx:id="dashboardPane" layoutX="20.0" layoutY="15.0" prefHeight="60.0" prefWidth="240.0" styleClass="dashboard">
+                            <children>
+                                <Label layoutX="75.0" layoutY="18.0" styleClass="dashLable" text="Dashboard">
+                                    <font>
+                                        <Font size="16.0" />
+                                    </font>
+                                </Label>
+                                <AnchorPane layoutX="15.0" layoutY="10.0" prefHeight="38.0" prefWidth="38.0" styleClass="icon">
+                                    <children>
+                                        <ImageView fitHeight="26.0" fitWidth="26.0" layoutX="6.0" layoutY="6.0">
+                                            <image>
+                                                <Image url="@../../icons/icons8-bar-chart-48.png" />
+                                            </image>
+                                        </ImageView>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+                <AnchorPane layoutX="10.0" layoutY="90.0" prefHeight="90.0" prefWidth="280.0">
+                    <children>
+                        <AnchorPane fx:id="managementPane" layoutX="20.0" layoutY="15.0" prefHeight="60.0" prefWidth="240.0" styleClass="manegment">
+                            <children>
+                                <Label layoutX="75.0" layoutY="18.0" styleClass="mangeLable" text="Management">
+                                    <font>
+                                        <Font size="16.0" />
+                                    </font>
+                                </Label>
+                                <AnchorPane layoutX="15.0" layoutY="10.0" prefHeight="38.0" prefWidth="38.0" styleClass="icon">
+                                    <children>
+                                        <ImageView fitHeight="24.0" fitWidth="24.0" layoutX="7.0" layoutY="7.0">
+                                            <image>
+                                                <Image url="@../../icons/icons8-file-48.png" />
+                                            </image>
+                                        </ImageView>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+                <AnchorPane layoutX="10.0" layoutY="170.0" prefHeight="90.0" prefWidth="280.0">
+                    <children>
+                        <AnchorPane fx:id="generatePane" layoutX="20.0" layoutY="15.0" prefHeight="60.0" prefWidth="240.0" styleClass="generate">
+                            <children>
+                                <Label layoutX="75.0" layoutY="18.0" styleClass="genLable" text="Generate">
+                                    <font>
+                                        <Font size="16.0" />
+                                    </font>
+                                </Label>
+                                <AnchorPane layoutX="15.0" layoutY="10.0" prefHeight="38.0" prefWidth="38.0" styleClass="icon">
+                                    <children>
+                                        <ImageView fitHeight="22.0" fitWidth="22.0" layoutX="8.0" layoutY="8.0">
+                                            <image>
+                                                <Image url="@../../icons/icons8-edit-48.png" />
+                                            </image>
+                                        </ImageView>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+                <AnchorPane layoutX="10.0" layoutY="250.0" prefHeight="90.0" prefWidth="280.0">
+                    <children>
+                        <AnchorPane fx:id="settingsPane" layoutX="20.0" layoutY="15.0" prefHeight="60.0" prefWidth="240.0" styleClass="settings">
+                            <children>
+                                <Label layoutX="75.0" layoutY="18.0" styleClass="settingLable" text="Settings">
+                                    <font>
+                                        <Font size="16.0" />
+                                    </font>
+                                </Label>
+                                <AnchorPane layoutX="15.0" layoutY="10.0" prefHeight="38.0" prefWidth="38.0" styleClass="icon">
+                                    <children>
+                                        <ImageView fitHeight="24.0" fitWidth="24.0" layoutX="7.0" layoutY="7.0">
+                                            <image>
+                                                <Image url="@../../icons/icons8-settings-48.png" />
+                                            </image>
+                                        </ImageView>
+                                    </children>
+                                </AnchorPane>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+
+                <!-- Spacer to push user data to bottom -->
+                <Region VBox.vgrow="ALWAYS" />
+
+                <AnchorPane prefHeight="85.0" prefWidth="280.0">
+                    <children>
+                        <AnchorPane layoutX="20.0" layoutY="18.0" prefHeight="60.0" prefWidth="240.0" styleClass="userdata">
+                            <children>
+                                <Label fx:id="usernameLabel" layoutX="40.0" layoutY="15.0" styleClass="username" text="User">
+                                    <font>
+                                        <Font size="20.0" />
+                                    </font>
+                                </Label>
+                                <Label layoutX="40.0" layoutY="38.0" styleClass="user-role" text="User">
+                                    <font>
+                                        <Font size="12.0" />
+                                    </font>
+                                </Label>
+                                <ImageView fitHeight="32.0" fitWidth="32.0" layoutX="190.0" layoutY="14.0">
+                                    <image>
+                                        <Image url="@../../icons/icons8-admin-48.png" />
+                                    </image>
+                                </ImageView>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+            </children>
+        </VBox>
+    </left>
+
+    <!-- Center will be loaded dynamically -->
+    <center>
+    </center>
+</BorderPane>

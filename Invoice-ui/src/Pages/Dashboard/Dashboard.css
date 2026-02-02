@@ -1,0 +1,310 @@
+/* ============================ */
+/* ROOT & GENERAL STYLES        */
+/* ============================ */
+.root {
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.dashboard-container {
+    -fx-background-color: #F1F3F8;
+    -fx-min-width: 750px;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ============================ */
+/* PAGE HEADERS                 */
+/* ============================ */
+.page-title {
+    -fx-text-fill: #0F172A;
+    -fx-font-weight: 700;
+    -fx-font-size: 28px;
+}
+
+.page-subtitle {
+    -fx-text-fill: #64748B;
+    -fx-font-weight: 400;
+    -fx-font-size: 14px;
+}
+
+.last-updated {
+    -fx-text-fill: #64748B;
+    -fx-font-weight: 500;
+}
+
+.refresh-btn {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #2563EB;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #3B82F6;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-padding: 10px 16px;
+    -fx-cursor: hand;
+}
+
+.refresh-btn:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+/* ============================ */
+/* STATS CARDS                  */
+/* ============================ */
+.stat-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.06), 10, 0, 0, 2);
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-min-height: 90px;
+}
+
+.stat-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 14, 0, 0, 4);
+    -fx-translate-y: -2px;
+}
+
+/* Icon backgrounds */
+.stat-icon-bg {
+    -fx-background-radius: 10px;
+    -fx-alignment: center;
+}
+
+.icon-blue {
+    -fx-background-color: linear-gradient(to bottom right, #DBEAFE, #BFDBFE);
+}
+
+.icon-green {
+    -fx-background-color: linear-gradient(to bottom right, #D1FAE5, #A7F3D0);
+}
+
+.icon-purple {
+    -fx-background-color: linear-gradient(to bottom right, #EDE9FE, #DDD6FE);
+}
+
+.icon-orange {
+    -fx-background-color: linear-gradient(to bottom right, #FFEDD5, #FED7AA);
+}
+
+/* Stat labels and values */
+.stat-label {
+    -fx-text-fill: #64748B;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+}
+
+.stat-value {
+    -fx-text-fill: #1E293B;
+    -fx-font-weight: 700;
+    -fx-font-size: 26px;
+}
+
+/* Payment Status Card Styles */
+.stat-card-paid {
+    -fx-background-color: linear-gradient(to bottom right, #F0FDF4, #DCFCE7);
+    -fx-border-color: #BBF7D0;
+}
+
+.stat-card-paid .stat-label {
+    -fx-text-fill: #166534;
+    -fx-font-weight: 700;
+}
+
+.stat-card-unpaid {
+    -fx-background-color: linear-gradient(to bottom right, #FEF2F2, #FEE2E2);
+    -fx-border-color: #FECACA;
+}
+
+.stat-card-unpaid .stat-label {
+    -fx-text-fill: #991B1B;
+    -fx-font-weight: 700;
+}
+
+.stat-card-debit {
+    -fx-background-color: linear-gradient(to bottom right, #FFF7ED, #FFEDD5);
+    -fx-border-color: #FED7AA;
+}
+
+.stat-card-debit .stat-label {
+    -fx-text-fill: #9A3412;
+    -fx-font-weight: 700;
+}
+
+.stat-card-credit {
+    -fx-background-color: linear-gradient(to bottom right, #EFF6FF, #DBEAFE);
+    -fx-border-color: #BFDBFE;
+}
+
+.stat-card-credit .stat-label {
+    -fx-text-fill: #1E40AF;
+    -fx-font-weight: 700;
+}
+
+/* Colored stat values */
+.stat-paid {
+    -fx-text-fill: #16A34A;
+}
+
+.stat-unpaid {
+    -fx-text-fill: #DC2626;
+}
+
+.stat-debit {
+    -fx-text-fill: #EA580C;
+}
+
+.stat-credit {
+    -fx-text-fill: #2563EB;
+}
+
+/* ============================ */
+/* CHART CARDS                  */
+/* ============================ */
+.chart-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.06), 10, 0, 0, 2);
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+}
+
+.chart-title {
+    -fx-text-fill: #1E293B;
+    -fx-font-weight: 600;
+    -fx-font-size: 16px;
+    -fx-padding: 0 0 10 0;
+}
+
+/* ============================ */
+/* PIE CHART STYLES             */
+/* ============================ */
+.pie-chart {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+    -fx-pie-label-visible: false;
+}
+
+.pie-chart .chart-pie {
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 2px;
+}
+
+.pie-chart .chart-pie:hover {
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* ============================ */
+/* LINE CHART STYLES            */
+/* ============================ */
+.line-chart {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+}
+
+.line-chart .chart-plot-background {
+    -fx-background-color: #FAFBFC;
+    -fx-background-radius: 6px;
+}
+
+.line-chart .chart-vertical-grid-lines {
+    -fx-stroke: #E2E8F0;
+    -fx-stroke-dash-array: 4 4;
+}
+
+.line-chart .chart-horizontal-grid-lines {
+    -fx-stroke: #E2E8F0;
+    -fx-stroke-dash-array: 4 4;
+}
+
+.line-chart .chart-series-line {
+    -fx-stroke: #2563EB;
+    -fx-stroke-width: 3px;
+}
+
+.line-chart .chart-line-symbol {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ============================ */
+/* CHART LEGEND                 */
+/* ============================ */
+.chart-legend {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 14px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 8px;
+}
+
+.chart-legend-item {
+    -fx-text-fill: #334155;
+    -fx-font-size: 11px;
+    -fx-font-weight: 600;
+}
+
+.chart-legend-item-symbol {
+    -fx-background-radius: 3px;
+    -fx-min-width: 12px;
+    -fx-min-height: 12px;
+}
+
+/* Chart Colors */
+.default-color0.chart-pie { -fx-pie-color: #10B981; }
+.default-color1.chart-pie { -fx-pie-color: #EF4444; }
+.default-color2.chart-pie { -fx-pie-color: #3B82F6; }
+.default-color3.chart-pie { -fx-pie-color: #F59E0B; }
+
+.default-color0.chart-series-line { -fx-stroke: #2563EB; }
+
+/* ============================ */
+/* CHART AXIS                   */
+/* ============================ */
+.axis {
+    -fx-tick-label-fill: #64748B;
+    -fx-font-size: 11px;
+}
+
+.axis-label {
+    -fx-text-fill: #334155;
+    -fx-font-weight: 600;
+}
+
+/* ============================ */
+/* SCROLLBAR                    */
+/* ============================ */
+.scroll-bar {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #CBD5E1;
+    -fx-background-radius: 8px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94A3B8;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}

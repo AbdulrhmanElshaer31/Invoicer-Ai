@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="controller.dialogs.ExpenseTypeDialogController"
+      styleClass="dialog-container" stylesheets="@dialogs.css" 
+      spacing="20" prefWidth="380">
+
+    <!-- Name -->
+    <VBox styleClass="form-section">
+        <Label text="Expense Type Name *" styleClass="form-label"/>
+        <TextField fx:id="nameField" promptText="e.g. Office Supplies, Travel" styleClass="form-input"/>
+    </VBox>
+
+    <!-- Cost Center -->
+    <VBox styleClass="form-section">
+        <Label text="Cost Center *" styleClass="form-label"/>
+        <Label text="Associate this expense type with a cost center" styleClass="form-sublabel"/>
+        <ComboBox fx:id="costCenterCombo" promptText="Select cost center" 
+                  styleClass="form-combo" maxWidth="Infinity"/>
+    </VBox>
+
+    <!-- Description -->
+    <VBox styleClass="form-section">
+        <Label text="Description" styleClass="form-label"/>
+        <TextArea fx:id="descriptionArea" promptText="Enter description..." 
+                  prefRowCount="3" styleClass="form-textarea"/>
+    </VBox>
+
+</VBox>

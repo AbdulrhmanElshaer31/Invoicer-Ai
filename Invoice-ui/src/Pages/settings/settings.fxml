@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToWidth="true" styleClass="settings-scroll-pane" stylesheets="@settings.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SettingsController">
+    <content>
+        <VBox spacing="24.0" styleClass="settings-container">
+            <padding>
+                <Insets top="30.0" right="40.0" bottom="40.0" left="40.0" />
+            </padding>
+
+            <!-- Page Header -->
+            <VBox spacing="6.0">
+                <Label text="Settings" styleClass="page-title">
+                    <font><Font size="28.0"/></font>
+                </Label>
+                <Label text="Manage your account settings" styleClass="page-subtitle">
+                    <font><Font size="14.0"/></font>
+                </Label>
+            </VBox>
+
+            <!-- Change Password Card -->
+            <VBox spacing="20.0" styleClass="card" maxWidth="500.0">
+                <padding>
+                    <Insets top="28.0" right="28.0" bottom="28.0" left="28.0" />
+                </padding>
+
+                <VBox spacing="4.0">
+                    <Label text="Change Password" styleClass="section-title">
+                        <font><Font size="18.0"/></font>
+                    </Label>
+                    <Label text="Ensure your account is secure with a strong password" styleClass="section-subtitle"/>
+                </VBox>
+
+                <Separator styleClass="form-separator"/>
+
+                <VBox spacing="18.0">
+                    <!-- Current Password -->
+                    <VBox spacing="8.0">
+                        <Label text="Current Password" styleClass="form-label" />
+                        <PasswordField fx:id="currentPasswordField" promptText="Enter current password" styleClass="form-input" />
+                    </VBox>
+
+                    <!-- New Password -->
+                    <VBox spacing="8.0">
+                        <Label text="New Password" styleClass="form-label" />
+                        <PasswordField fx:id="newPasswordField" promptText="Enter new password (min 6 characters)" styleClass="form-input" />
+                    </VBox>
+
+                    <!-- Confirm Password -->
+                    <VBox spacing="8.0">
+                        <Label text="Confirm New Password" styleClass="form-label" />
+                        <PasswordField fx:id="confirmPasswordField" promptText="Confirm new password" styleClass="form-input" />
+                    </VBox>
+
+                    <Button fx:id="updatePasswordBtn" text="Update Password" styleClass="btn-primary" onAction="#handleUpdatePassword" />
+                </VBox>
+            </VBox>
+
+            <!-- Logout Section -->
+            <VBox spacing="16.0" styleClass="card, logout-card" maxWidth="500.0">
+                <padding>
+                    <Insets top="24.0" right="28.0" bottom="24.0" left="28.0" />
+                </padding>
+
+                <HBox spacing="16.0" alignment="CENTER_LEFT">
+                    <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+                        <Label text="Session" styleClass="section-title">
+                            <font><Font size="16.0"/></font>
+                        </Label>
+                        <Label text="Sign out of your current session" styleClass="section-subtitle"/>
+                    </VBox>
+                    <Button fx:id="logoutBtn" text="Logout" styleClass="btn-logout" onAction="#handleLogout" />
+                </HBox>
+            </VBox>
+
+        </VBox>
+    </content>
+</ScrollPane>

@@ -1,0 +1,186 @@
+/* ============================ */
+/* ROOT & GENERAL STYLES        */
+/* ============================ */
+.root {
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+    -fx-background-color: #F1F3F8;
+}
+
+/* ============================ */
+/* HEADER & TOP SECTION         */
+/* ============================ */
+.header {
+    -fx-font-size: 24px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #2563EB;
+}
+
+.devider {
+    -fx-background-color: #E0E4EB;
+    -fx-pref-height: 1px;
+}
+
+.sidebar, .sidebar-top {
+    -fx-background-color: #FFFFFF;
+    -fx-border-radius: 0;
+}
+
+.top-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10px 20px;
+}
+
+.welcome-text {
+    -fx-text-fill: #1E293B;
+    -fx-font-weight: 600;
+}
+
+.subtitle-text {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 14px;
+    -fx-font-weight: 400;
+}
+
+/* ============================ */
+/* LOGOUT BUTTON                */
+/* ============================ */
+.logout-btn {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #DC2626;
+    -fx-background-radius: 10px;
+    -fx-border-color: #FECACA;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 24px;
+    -fx-cursor: hand;
+}
+
+.logout-btn:hover {
+    -fx-background-color: #FECACA;
+    -fx-border-color: #FCA5A5;
+    -fx-effect: dropshadow(gaussian, rgba(220, 38, 38, 0.2), 8, 0, 0, 2);
+}
+
+.logout-btn:pressed {
+    -fx-background-color: #FCA5A5;
+}
+
+/* ============================ */
+/* SIDEBAR MENU ITEMS           */
+/* ============================ */
+.home, .dashboard, .manegment, .generate, .settings {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-padding: 12px 15px;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 0 0px;
+    -fx-border-radius: 10px;
+}
+
+.icon {
+    -fx-background-color: #F3F4F6;
+    -fx-background-radius: 8px;
+}
+
+.username {
+    -fx-font-size: 20px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1E293B;
+}
+
+.user-role {
+    -fx-text-fill: #94A3B8;
+    -fx-font-weight: 400;
+}
+
+.home:hover, .dashboard:hover, .manegment:hover, .generate:hover, .settings:hover {
+    -fx-background-color: #F8FAFC;
+}
+
+.homeLable, .dashLable, .mangeLable, .genLable, .settingLable {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 16px;
+    -fx-font-weight: 500;
+}
+
+.home:hover .homeLable, .dashboard:hover .dashLable, .manegment:hover .mangeLable,
+.generate:hover .genLable, .settings:hover .settingLable {
+    -fx-text-fill: #2563EB;
+}
+
+.home:hover .icon, .dashboard:hover .icon, .manegment:hover .icon,
+.generate:hover .icon, .settings:hover .icon {
+    -fx-background-color: #EFF6FF;
+}
+
+/* ============================ */
+/* ACTIVE MENU STATE            */
+/* ============================ */
+.home.active, .dashboard.active, .manegment.active, .generate.active, .settings.active {
+    -fx-background-color: #EFF6FF;
+    -fx-border-color: transparent transparent transparent #2563EB;
+    -fx-border-width: 0 0 0 4px;
+}
+
+.home.active .homeLable, .dashboard.active .dashLable, .manegment.active .mangeLable,
+.generate.active .genLable, .settings.active .settingLable {
+    -fx-text-fill: #2563EB;
+}
+
+.home.active .icon, .dashboard.active .icon, .manegment.active .icon,
+.generate.active .icon, .settings.active .icon {
+    -fx-background-color: #DBEAFE;
+}
+
+/* ============================ */
+/* USER DATA CARD               */
+/* ============================ */
+.userdata {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+}
+
+.userdata:hover {
+    -fx-background-color: #EFF6FF;
+    -fx-border-color: #BFDBFE;
+}
+
+/* ============================ */
+/* SCROLLBAR STYLING            */
+/* ============================ */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #CBD5E1;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94A3B8;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
